@@ -1,0 +1,10 @@
+C:\Users\Allied\Downloads\mih\Laborator_11\obj\Debug\Laborator_11.csproj.AssemblyReference.cache
+C:\Users\Allied\Downloads\mih\Laborator_11\obj\Debug\laborator_11.Form1.resources
+C:\Users\Allied\Downloads\mih\Laborator_11\obj\Debug\Laborator_11.Properties.Resources.resources
+C:\Users\Allied\Downloads\mih\Laborator_11\obj\Debug\Laborator_11.csproj.GenerateResource.cache
+C:\Users\Allied\Downloads\mih\Laborator_11\obj\Debug\Laborator_11.csproj.CoreCompileInputs.cache
+C:\Users\Allied\Downloads\mih\Laborator_11\bin\Debug\Laborator_11.exe.config
+C:\Users\Allied\Downloads\mih\Laborator_11\bin\Debug\Laborator_11.exe
+C:\Users\Allied\Downloads\mih\Laborator_11\bin\Debug\Laborator_11.pdb
+C:\Users\Allied\Downloads\mih\Laborator_11\obj\Debug\Laborator_11.exe
+C:\Users\Allied\Downloads\mih\Laborator_11\obj\Debug\Laborator_11.pdb
